@@ -1,0 +1,58 @@
+# データセット
+data/
+
+# Pythonキャッシュファイル
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 仮想環境
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# 学習済みモデルとチェックポイント
+models/
+models_test/
+models_test2/
+test_models/
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.pkl
+*.pickle
+
+# 実験結果とログ
+logs/
+results/
+test_results/
+*.log
+
+# 一時ファイル
+*.tmp
+*.temp
+curl_output.txt
+
+# IDE設定
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS固有のファイル
+.DS_Store
+Thumbs.db
+
+# 環境変数ファイル
+.env
+.env.local
